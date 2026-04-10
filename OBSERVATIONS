@@ -1,0 +1,18 @@
+Both models worked well, with AUC around 0.85.
+The simple model was slightly better than the deep model (0.853 vs 0.850).
+
+This shows that a more complex model (deep network) does not always give better results, especially when the dataset is small. The deep model may be slightly overfitting.
+
+The model made 31 errors, which means it is not perfect but still performs well. Some cases are just harder to predict because the dataset does not have enough information.
+
+From the hyperparameter tests, the best result (AUC ≈ 0.859) was with:
+
+Learning rate = 0.001
+Batch size = 32
+Epochs = 30
+
+We also noticed:
+
+Lower learning rate gives more stable results
+Too many epochs can make performance worse (overfitting)
+Batch size 32 works better than 16
